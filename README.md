@@ -4,6 +4,10 @@
   <img src="./assets/lock-wood.png" width="256" alt="logo">
 </p>
 
+<p align="center">
+  <img src="./assets/palette.png" alt="palette">
+</p>
+
 lock-wood is a cross-platform dark colour scheme for Neovim, terminal emulators,
 web applications, documentation, and developer tooling. It is built around a
 charcoal foundation and a deliberately muted syntax palette: dusty rose, sage
