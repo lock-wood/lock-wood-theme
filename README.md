@@ -88,6 +88,7 @@ these roles:
    - [btop](./applications/btop/README.md)
    - [herdr](./applications/herdr/README.md)
    - [neovim](https://github.com/lock-wood/neovim)
+   - [vscode](https://github.com/lock-wood/vscode)
 
 2. Terminals
    - [alacritty](./terminals/alacritty/README.md)
